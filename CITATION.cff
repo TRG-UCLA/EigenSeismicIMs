@@ -4,6 +4,7 @@ type: software
 title: "Code and data for 'Multi-criteria selection of seismic intensity measures as a generalized eigenproblem: Optimal composites, vector dimension, and optimality factors'"
 version: "1.0"
 date-released: "2026-12-12"
+doi: 10.5281/zenodo.25127223
 license: GPL-3.0-only
 repository-code: "https://github.com/TRG-UCLA/EigenSeismicIMs"
 authors:

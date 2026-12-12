@@ -2,7 +2,7 @@
 
 Ertugrul Taciroglu (University of California, Los Angeles; etacir@ucla.edu) and Ömer Faruk Nemutlu (Bingol University; University of California, Los Angeles)
 
-Version 1.0, 12 December 2026. Each release of this repository is archived at Zenodo, which assigns its DOI; the paper cites the DOI of the release it used. The paper has been submitted to *Earthquake Engineering & Structural Dynamics*. Repository: https://github.com/TRG-UCLA/EigenSeismicIMs.
+Version 1.0, 12 December 2026. DOI of this archive: 10.5281/zenodo.25127223. The paper has been submitted to *Earthquake Engineering & Structural Dynamics*. Repository: https://github.com/TRG-UCLA/EigenSeismicIMs.
 
 This archive holds the scripts and the stored results that produce every number, table, and figure of the paper and of its Supporting Information, and a technical report that documents the models and gives further analyses.
 
