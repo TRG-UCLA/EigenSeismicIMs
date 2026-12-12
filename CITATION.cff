@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the archive and the paper it accompanies."
+type: software
+title: "Code and data for 'Multi-criteria selection of seismic intensity measures as a generalized eigenproblem: Optimal composites, vector dimension, and optimality factors'"
+version: "1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-only
+repository-code: "https://github.com/TRG-UCLA/EigenSeismicIMs"
+authors:
+  - family-names: Taciroglu
+    given-names: Ertugrul
+    affiliation: "University of California, Los Angeles"
+    orcid: "https://orcid.org/0000-0001-9618-1210"
+  - family-names: Nemutlu
+    given-names: "Ömer Faruk"
+    affiliation: "Bingol University; University of California, Los Angeles"
+    orcid: "https://orcid.org/0000-0001-7841-3911"
+keywords:
+  - intensity measure selection
+  - compound intensity measure
+  - generalized eigenproblem
+  - canonical correlation analysis
+  - vector intensity measure
+  - collapse capacity
+  - OpenSees

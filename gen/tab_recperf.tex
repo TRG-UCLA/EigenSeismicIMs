@@ -1,0 +1,33 @@
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Dispersion $\beta$} & \multicolumn{2}{c}{$\varphi$} & & \multicolumn{3}{c}{$R^2$ of residual on $(M,\ln R_{JB})$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(l){9-11}
+Intensity measure & PSDR & PFA & $V_E$ & RMS & & 5--95\% & $\varphi_{\mathrm{own}}$ & PSDR & PFA & $V_E$ \\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Single IMs}} \\
+ $S_a(T_1)$ & 0.218 & 0.338 & 0.215 & 0.263 & 1.43 & 1.35--1.55 & --- & 0.055 & 0.075 & 0.098 \\
+ PGA & 0.594 & 0.256 & 0.520 & 0.479 & 4.73 & 4.33--5.13 & --- & 0.156 & 0.064 & 0.246 \\
+ PGV & 0.345 & 0.339 & 0.317 & 0.334 & 2.30 & 2.02--2.54 & --- & 0.033 & 0.107 & 0.003 \\
+ CAV & 0.540 & 0.379 & 0.369 & 0.436 & 3.93 & 3.55--4.44 & --- & 0.129 & 0.240 & 0.065 \\
+\addlinespace
+\multicolumn{11}{@{}l}{\emph{Composites with fixed exponents from the literature}} \\
+ $S^{*}=S_a(T_1)^{0.5}\,S_a(2T_1)^{0.5}$ & 0.291 & 0.398 & 0.265 & 0.323 & 2.15 & 1.81--2.58 & 1.55 & 0.104 & 0.111 & 0.020 \\
+ $I_{N_p}=S_a(T_1)\,N_p^{0.4}$ & 0.199 & 0.352 & 0.200 & 0.261 & 1.40 & 1.24--1.58 & 1.03 & 0.071 & 0.087 & 0.048 \\
+ $S_{a,\mathrm{avg}}$ over $0.2T_1$ to $2T_1$ & 0.318 & 0.231 & 0.273 & 0.276 & 1.57 & 1.44--1.68 & 1.44 & 0.031 & 0.030 & 0.181 \\
+ $I_F=\mathrm{PGV}\,t_D^{0.25}$ & 0.394 & 0.389 & 0.329 & 0.372 & 2.86 & 2.30--3.22 & 1.28 & 0.128 & 0.167 & 0.026 \\
+\addlinespace
+\multicolumn{11}{@{}l}{\emph{Composites of the four IMs from multivariate statistics}} \\
+ First principal component & 0.309 & 0.245 & 0.236 & 0.266 & 1.45 & 1.37--1.60 & --- & 0.005 & 0.135 & 0.052 \\
+ Partial least squares, one component & 0.304 & 0.245 & 0.233 & 0.263 & 1.42 & 1.35--1.54 & --- & 0.005 & 0.134 & 0.055 \\
+ Canonical correlation, first variate & 0.204 & 0.283 & 0.161 & 0.222 & 1.01 & 1.01--1.03 & --- & 0.025 & 0.104 & 0.070 \\
+ Canonical correlation, two variates & 0.204 & 0.203 & 0.148 & 0.187 & 0.72 & 0.67--0.78 & --- & 0.038 & 0.016 & 0.003 \\
+\addlinespace
+\multicolumn{11}{@{}l}{\emph{Present formulation, equal weights}} \\
+ Joint scalar, two IMs & 0.216 & 0.268 & 0.212 & 0.234 & 1.13 & 1.08--1.17 & --- & 0.030 & 0.035 & 0.214 \\
+ Joint scalar, four IMs & 0.204 & 0.272 & 0.174 & 0.220 & 1.00 & --- & --- & 0.005 & 0.087 & 0.110 \\
+ Joint scalar, four IMs, exponents from the simulated suite & 0.203 & 0.272 & 0.177 & 0.221 & 1.01 & 1.00--1.02 & --- & 0.003 & 0.078 & 0.127 \\
+ Two-component vector, four IMs & 0.193 & 0.196 & 0.161 & 0.184 & 0.70 & 0.66--0.75 & --- & 0.052 & 0.014 & 0.029 \\
+ Per-criterion optimum, two IMs & 0.205 & 0.197 & 0.204 & 0.202 & 0.84 & --- & --- & 0.023 & 0.015 & 0.156 \\
+ Per-criterion optimum, four IMs & 0.180 & 0.196 & 0.141 & 0.174 & 0.63 & 0.60--0.67 & --- & 0.011 & 0.014 & 0.000 \\
+\bottomrule
+\end{tabular}

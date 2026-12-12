@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Simulated suite} & \multicolumn{3}{c}{Recorded suite} & \multicolumn{3}{c}{Steel frame} & \multicolumn{2}{c}{$R^2$ on the IM (sim.)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-12}
+Intensity measure & PSDR & PFA & $V_E$ & PSDR & PFA & $V_E$ & PSDR & PFA & $V_E$ & $M$ & $\ln R$ \\
+\midrule
+ $S_a(T_1)$ & 0.061 & 0.090 & 0.404 & 0.099 & 0.087 & 0.136 & 0.011 & 0.044 & 0.025 & 0.40 & 0.31 \\
+ PGA & 0.236 & 0.124 & 0.499 & 0.194 & 0.064 & 0.270 & 0.196 & 0.130 & 0.218 & 0.25 & 0.46 \\
+ PGV & 0.071 & 0.144 & 0.072 & 0.033 & 0.108 & 0.004 & 0.003 & 0.023 & 0.007 & 0.50 & 0.29 \\
+ CAV & 0.164 & 0.298 & 0.091 & 0.146 & 0.241 & 0.073 & 0.043 & 0.114 & 0.026 & 0.64 & 0.22 \\
+ $S_{a,\mathrm{avg}}$ & 0.010 & 0.052 & 0.325 & 0.035 & 0.037 & 0.182 & 0.040 & 0.014 & 0.063 & 0.39 & 0.37 \\
+\midrule
+ Joint scalar, two IMs & 0.023 & 0.024 & 0.483 & 0.040 & 0.036 & 0.220 & 0.052 & 0.003 & 0.075 & 0.38 & 0.35 \\
+ Joint scalar, four IMs & 0.050 & 0.117 & 0.252 & 0.005 & 0.089 & 0.110 & 0.028 & 0.031 & 0.035 & 0.44 & 0.33 \\
+ Joint scalar, four IMs, CAV term removed & 0.000 & 0.046 & 0.395 & 0.005 & 0.056 & 0.156 & 0.029 & 0.009 & 0.054 & 0.40 & 0.34 \\
+ Two-component vector, four IMs & 0.072 & 0.025 & 0.025 & 0.067 & 0.032 & 0.036 & 0.020 & 0.058 & 0.008 & 0.70 & 0.53 \\
+ Per-criterion optimum, four IMs & 0.014 & 0.030 & 0.003 & 0.019 & 0.035 & 0.001 & 0.011 & 0.060 & 0.014 & 0.85 & 0.54 \\
+\bottomrule
+\end{tabular}

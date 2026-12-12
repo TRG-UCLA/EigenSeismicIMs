@@ -1,0 +1,32 @@
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{RMS dispersion} & \multicolumn{3}{c}{Optimality factor $\varphi$} & \multicolumn{3}{c}{$\varphi_{\mathrm{own}}$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Intensity measure & Sim. & Rec. & Frame & Sim. & Rec. & Frame & Sim. & Rec. & Frame \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Single IMs}} \\
+ $S_a(T_1)$ & 0.262 & 0.263 & 0.292 & 1.41 & 1.43 & 1.31 & --- & --- & --- \\
+ PGA & 0.441 & 0.479 & 0.519 & 4.01 & 4.73 & 4.13 & --- & --- & --- \\
+ PGV & 0.369 & 0.334 & 0.353 & 2.80 & 2.30 & 1.92 & --- & --- & --- \\
+ CAV & 0.459 & 0.436 & 0.421 & 4.34 & 3.93 & 2.72 & --- & --- & --- \\
+\addlinespace
+\multicolumn{10}{@{}l}{\emph{Composites with fixed exponents from the literature}} \\
+ $S^{*}=S_a(T_1)^{0.5}\,S_a(2T_1)^{0.5}$ & 0.305 & 0.323 & 0.350 & 1.92 & 2.15 & 1.88 & 1.46 & 1.55 & 1.44 \\
+ $I_{N_p}=S_a(T_1)\,N_p^{0.4}$ & 0.251 & 0.261 & 0.299 & 1.30 & 1.40 & 1.38 & 1.01 & 1.03 & 1.06 \\
+ $S_{a,\mathrm{avg}}$ over $0.2T_1$ to $2T_1$ & 0.267 & 0.276 & 0.292 & 1.47 & 1.57 & 1.31 & 1.37 & 1.44 & 1.20 \\
+ $I_F=\mathrm{PGV}\,t_D^{0.25}$ & 0.400 & 0.372 & 0.363 & 3.30 & 2.86 & 2.03 & 1.18 & 1.28 & 1.06 \\
+\addlinespace
+\multicolumn{10}{@{}l}{\emph{Composites of the four IMs from multivariate statistics}} \\
+ First principal component & 0.260 & 0.266 & 0.301 & 1.40 & 1.45 & 1.39 & --- & --- & --- \\
+ Partial least squares, one component & 0.259 & 0.263 & 0.297 & 1.38 & 1.42 & 1.35 & --- & --- & --- \\
+ Canonical correlation, first variate & 0.223 & 0.222 & 0.261 & 1.02 & 1.01 & 1.05 & --- & --- & --- \\
+ Canonical correlation, two variates & 0.194 & 0.187 & 0.229 & 0.77 & 0.72 & 0.81 & --- & --- & --- \\
+\addlinespace
+\multicolumn{10}{@{}l}{\emph{Present formulation, equal weights}} \\
+ Joint scalar, two IMs & 0.236 & 0.234 & 0.267 & 1.15 & 1.13 & 1.09 & --- & --- & --- \\
+ Joint scalar, four IMs & 0.220 & 0.220 & 0.255 & 1.00 & 1.00 & 1.00 & --- & --- & --- \\
+ Joint scalar, four IMs, transferred exponents & 0.221 & 0.221 & 0.258 & 1.01 & 1.01 & 1.03 & --- & --- & --- \\
+ Two-component vector, four IMs & 0.191 & 0.184 & 0.229 & 0.75 & 0.70 & 0.80 & --- & --- & --- \\
+ Per-criterion optimum, four IMs & 0.178 & 0.174 & 0.226 & 0.65 & 0.63 & 0.78 & --- & --- & --- \\
+\bottomrule
+\end{tabular}

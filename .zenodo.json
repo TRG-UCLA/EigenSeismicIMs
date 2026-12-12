@@ -1,0 +1,37 @@
+{
+ "title": "Code and data for \"Multi-criteria selection of seismic intensity measures as a generalized eigenproblem: Optimal composites, vector dimension, and optimality factors\"",
+ "description": "<p>Scripts and stored results that produce every number, table, and figure of the paper \"Multi-criteria selection of seismic intensity measures as a generalized eigenproblem: Optimal composites, vector dimension, and optimality factors\" by E. Taciroglu and Ö. F. Nemutlu (submitted to Earthquake Engineering &amp; Structural Dynamics) and of its Supporting Information, with a technical report that documents the models and gives further analyses.</p><p>Contents: the stochastic simulation of 16,000 ground motions and the analyses of an eight-story shear building in OpenSeesPy; the same for recorded motions of the PEER NGA database; a four-story steel moment frame, translated to OpenSeesPy from the Tcl model distributed by Elkady and Lignos, with its checks and incremental dynamic analyses; the formulation (moments, generalized eigenproblem, vector intensity measures, collapse criterion); and the stored catalogs of intensity measures, demands, and collapse intensities from which the results can be rebuilt without ground-motion files. The recorded acceleration histories are not redistributed; the archive lists the record sequence number and component of every motion used.</p>",
+ "upload_type": "software",
+ "version": "1.0",
+ "access_right": "open",
+ "license": "gpl-3.0-only",
+ "creators": [
+  {
+   "name": "Taciroglu, Ertugrul",
+   "affiliation": "University of California, Los Angeles",
+   "orcid": "0000-0001-9618-1210"
+  },
+  {
+   "name": "Nemutlu, Ömer Faruk",
+   "affiliation": "Bingol University; University of California, Los Angeles",
+   "orcid": "0000-0001-7841-3911"
+  }
+ ],
+ "keywords": [
+  "intensity measure selection",
+  "compound intensity measure",
+  "generalized eigenproblem",
+  "canonical correlation analysis",
+  "vector intensity measure",
+  "collapse capacity",
+  "OpenSees"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/amaelkady/OpenSEES_Models_SMF",
+   "relation": "isDerivedFrom",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "The second author was supported by the Scientific and Technological Research Council of Türkiye (TÜBİTAK) through its 2219 International Postdoctoral Research Fellowship Programme (grant number 1059B192500361)."
+}

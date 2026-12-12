@@ -1,0 +1,28 @@
+\begin{tabular}{@{}p{0.34\textwidth}p{0.2\textwidth}p{0.24\textwidth}p{0.14\textwidth}@{}}
+\toprule
+Quantity & Port & Reference & Difference \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Against the distributed file \texttt{SMF4B.tcl}}} \\
+ Commands that create nodes; frame elements; hinge springs; panel-zone springs & 130; 74; 56; 16 & same numbers of commands & none \\
+ Mass (kip\,s$^2$/in) & 7.2648 & 7.265 (printed by the file) & none \\
+ Gravity load (kip); sum of vertical reactions & 3236.45; 3236.45 & 3236.450 (printed by the file) & none \\
+ First mode at the four floors, mass-normalized, before gravity & 0.13418, 0.28636, 0.42889, 0.52567 & 0.13418, 0.28636, 0.42889, 0.52567 (lateral load vector stored in the file) & none to five digits \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Against runs of \texttt{SMF4B.tcl} in OpenSees 3.8.0 (Tcl), given in the column Reference}} \\
+ Periods of modes 1 to 4 before gravity (s) & 1.432, 0.449, 0.234, 0.137 & 1.432, 0.449, 0.234, 0.137 & none to the digits the file prints \\
+ Sum of vertical reactions after the gravity steps, file as distributed (kip) & 6{,}472.91 & 6{,}472.91; pseudo-time 1.1 to 2.0 & none \\
+ The same with \texttt{loadConst -time 0.0} after the static step & 3{,}236.45 & 3{,}236.45; pseudo-time 0.1 to 1.0 & none \\
+ Pushover, peak base shear (kip): file as distributed; loads applied once & 392.12; 431.88 & 392.12; 431.88 & 0.003\% of the peak at most along the curve \\
+ Record \texttt{NR94cnp}, unscaled, file as distributed: peak drift ratio of stories 1 to 4 (\%) & 3.43, 3.91, 3.43, 1.80 & 3.43, 3.91, 3.43, 1.80 & 0.0003\% of the peak at most over time \\
+ The same with the loads applied once & 1.91, 2.15, 1.88, 1.12 & 1.91, 2.15, 1.88, 1.12 & 0.0005\% of the peak at most over time \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Against the values published for the four-story building \citep{ElkadyLignos2014,ElkadyLignos2015,ElkadyLignos2015STESSA}}} \\
+ $T_1$ (s), file as distributed & 1.432 & 1.51 (bare), 1.37 (composite beams) & in between \\
+ $T_1$ (s), beam stiffness factor 1.0 & 1.548 & 1.51 (bare) & +2.5\% \\
+ $T_1$ (s), file \texttt{SMF4CG.tcl} with factor 1.0 & 1.401 & 1.38 (bare with gravity framing) & +1.5\% \\
+ $T_1$ (s), file \texttt{SMF4CG.tcl} as distributed & 1.310 & 1.25 (composite with gravity framing) & +4.8\% \\
+ Static overstrength, file as distributed & 1.70--1.96 & 1.75 (bare; 2.00 in the 2014 paper) & range contains the first \\
+ Static overstrength, \texttt{SMF4CG.tcl} as distributed & 2.70--3.12 & 2.95 (composite with gravity framing) & range contains it \\
+ Collapse intensity of the 44 far-field components in terms of $S_a(1.51\,\mathrm{s})$: median (g); dispersion & 1.00; 0.40 & 1.03; 0.45 (bare) & $-$3\% in the median \\
+\bottomrule
+\end{tabular}
