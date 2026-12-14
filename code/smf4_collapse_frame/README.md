@@ -85,7 +85,7 @@ one factor, so this row does not by itself confirm the period.
 Published values are from Table 1 of Elkady and Lignos, "Seismic design criteria for steel moment resisting frames
 for collapse risk mitigation", STESSA 2015. B = bare, C = composite beams,
 BG = bare with gravity framing, CG = composite with gravity framing. The values of the two journal papers (Elkady and
-Lignos 2014, 2015) are compared in finding 9 and in the table of checks of the Supporting Information of the paper.
+Lignos 2014, 2015) are compared in finding 9 and in the table of checks among the supplementary tables of the paper.
 
 | Model version | T1 port (s) | T1 published (s) | Difference |
 |---|---|---|---|
@@ -135,7 +135,7 @@ O. F. Nemutlu ran four check files in OpenSees 3.8.0 (Tcl, macOS on ARM) on 25 N
 record `NR94cnp.txt` of the original repository, each with the analysis sequence of the file and with the gravity loads
 applied once. `tcl_check/verify_tcl_runs.py` compared the recorder files of these runs with the output of the port for the
 same four runs. Its stored output is `tcl_check/verify_tcl_runs.json`; `../paper_tables_smf.py` reads it for the table of
-checks in the Supporting Information of the paper (Table R20 of the technical report) and stops if the agreement is lost.
+checks among the supplementary tables of the paper (Table R20 of the technical report) and stops if the agreement is lost.
 The recorder files of both sets of runs are in `tcl_check/original_files_and_runs.zip`.
 
 | Quantity | OpenSees 3.8.0, Tcl | Port |

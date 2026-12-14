@@ -2,9 +2,9 @@
 
 Ertugrul Taciroglu (University of California, Los Angeles; etacir@ucla.edu) and Ömer Faruk Nemutlu (Bingol University; University of California, Los Angeles)
 
-Version 1.0, 12 December 2026. DOI of this archive: 10.5281/zenodo.25127223. The paper has been submitted to *Earthquake Engineering & Structural Dynamics*. Repository: https://github.com/TRG-UCLA/EigenSeismicIMs.
+Version 1.1, 14 December 2026. DOI of the archive (all versions): 10.5281/zenodo.25127222; version 1.0 of 12 December 2026 has the DOI 10.5281/zenodo.25127223. Version 1.1 adds the supplementary tables of the paper (`report/SupplementaryTables.pdf`); code, data and results are unchanged. The paper has been submitted to *Earthquake Engineering & Structural Dynamics*. Repository: https://github.com/TRG-UCLA/EigenSeismicIMs.
 
-This archive holds the scripts and the stored results that produce every number, table, and figure of the paper and of its Supporting Information, and a technical report that documents the models and gives further analyses.
+This archive holds the scripts and the stored results that produce every number, table, and figure of the paper and of its supplementary tables, the supplementary tables themselves (Tables S1 to S16, to which the paper refers), and a technical report that documents the models and gives further analyses.
 
 ## Contents
 
@@ -18,8 +18,9 @@ This archive holds the scripts and the stored results that produce every number,
 | `code/paper_results*.py`, `code/paper_tables*.py`, `code/paper_figs*.py` | The statistical analyses, and the scripts that write the numbers, tables, and figures |
 | `code/catalog_*.npz` | Stored catalogs: intensity measures and demands of every analysis (16,000 simulated motions; 3,315 recorded components on the shear building; 500 on the frame), the two-component measures, and the intensity measures and spectra that the statistics of the frame take from the record files beyond those of its catalog (`catalog_smf_spectra.npz`) |
 | `results/` | Stored results (JSON), the collapse intensities of the 44 far-field components, and lists of the recordings used (`recorded_suite.csv`, `frame_suite.csv`, `collapse_records.csv`) |
-| `gen/`, `figs/` | The numbers and tables as they enter the paper, its Supporting Information, and the technical report (LaTeX), and the figures |
-| `report/TechnicalReport.pdf` | Technical report: the propositions of the paper with full proofs, the documentation of the two structural models, of the ground-motion simulation and of their checks, and analyses that go beyond those of the paper. Its numbers carry the prefix R; sixteen of its tables are those of the Supporting Information of the paper |
+| `gen/`, `figs/` | The numbers and tables as they enter the paper, its supplementary tables, and the technical report (LaTeX), and the figures |
+| `report/SupplementaryTables.pdf` | Supplementary tables of the paper: Tables S1 to S16, which the paper cites by these numbers. Nine pages of tables with their captions |
+| `report/TechnicalReport.pdf` | Technical report: the propositions of the paper with full proofs, the documentation of the two structural models, of the ground-motion simulation and of their checks, and analyses that go beyond those of the paper. Its numbers carry the prefix R; sixteen of its tables are the supplementary tables of the paper |
 | `build_smf.sh`, `build_rotd.sh`, `build_checks.sh` | Sequences for the frame, for the two-component measures, and for the checks of record-set design, response regime, sufficiency tests, hazard estimates without a functional form, a larger candidate set, and damping (`code/paper_results_checks.py`, `code/damping_check.py`) |
 | `code/test_os.py`, `code/fig_hyst_data.py` | A short test of the shear-building model, and the run behind the hysteresis loop of the model figure (`results/hyst.npz`) |
 | `LICENSE`, `CITATION.cff` | GNU General Public License, version 3; how to cite |
